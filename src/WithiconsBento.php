@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsBento: string
 {
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:a-arrow-down */
+    case AArrowDown = 'withicons-bento:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:a-arrow-up */
+    case AArrowUp = 'withicons-bento:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:a-large-small */
     case ALargeSmall = 'withicons-bento:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:abacus */
+    case Abacus = 'withicons-bento:abacus';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:accessibility */
     case Accessibility = 'withicons-bento:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:alarm-clock-off */
     case AlarmClockOff = 'withicons-bento:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-bento:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:alert-circle */
     case AlertCircle = 'withicons-bento:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:angry */
     case Angry = 'withicons-bento:angry';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:ant */
+    case Ant = 'withicons-bento:ant';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:aperture */
     case Aperture = 'withicons-bento:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:armchair */
     case Armchair = 'withicons-bento:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:arrow-big-down */
+    case ArrowBigDown = 'withicons-bento:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:arrow-big-left */
+    case ArrowBigLeft = 'withicons-bento:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:arrow-big-right */
+    case ArrowBigRight = 'withicons-bento:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:arrow-big-up */
     case ArrowBigUp = 'withicons-bento:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-bento:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:arrow-down-up */
+    case ArrowDownUp = 'withicons-bento:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:arrow-left */
     case ArrowLeft = 'withicons-bento:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:arrow-right */
     case ArrowRight = 'withicons-bento:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:arrow-right-left */
+    case ArrowRightLeft = 'withicons-bento:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-bento:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-bento:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:avocado */
+    case Avocado = 'withicons-bento:avocado';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:award */
     case Award = 'withicons-bento:award';
 
@@ -298,14 +331,26 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-bento:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:badge-help */
+    case BadgeHelp = 'withicons-bento:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:badge-info */
     case BadgeInfo = 'withicons-bento:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:badge-minus */
+    case BadgeMinus = 'withicons-bento:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:badge-percent */
     case BadgePercent = 'withicons-bento:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:badge-plus */
+    case BadgePlus = 'withicons-bento:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:badge-x */
     case BadgeX = 'withicons-bento:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:baggage-claim */
+    case BaggageClaim = 'withicons-bento:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:baguette */
     case Baguette = 'withicons-bento:baguette';
@@ -327,6 +372,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:banknote */
     case Banknote = 'withicons-bento:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-bento:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:barcode */
     case Barcode = 'withicons-bento:barcode';
@@ -363,6 +411,12 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:bed */
     case Bed = 'withicons-bento:bed';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:bed-double */
+    case BedDouble = 'withicons-bento:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:bed-single */
+    case BedSingle = 'withicons-bento:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:bee */
     case Bee = 'withicons-bento:bee';
@@ -412,11 +466,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:black-cat */
     case BlackCat = 'withicons-bento:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:blinds */
+    case Blinds = 'withicons-bento:blinds';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:blocks */
     case Blocks = 'withicons-bento:blocks';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:bluetooth */
     case Bluetooth = 'withicons-bento:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:bluetooth-connected */
+    case BluetoothConnected = 'withicons-bento:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:bluetooth-off */
     case BluetoothOff = 'withicons-bento:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:book */
     case Book = 'withicons-bento:book';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:book-heart */
+    case BookHeart = 'withicons-bento:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:book-marked */
     case BookMarked = 'withicons-bento:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:boxes */
     case Boxes = 'withicons-bento:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:boxing-glove */
+    case BoxingGlove = 'withicons-bento:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:braces */
     case Braces = 'withicons-bento:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:briefcase-medical */
     case BriefcaseMedical = 'withicons-bento:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:bring-to-front */
+    case BringToFront = 'withicons-bento:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:broom */
     case Broom = 'withicons-bento:broom';
@@ -517,11 +586,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cable */
     case Cable = 'withicons-bento:cable';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cable-car */
+    case CableCar = 'withicons-bento:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cactus */
     case Cactus = 'withicons-bento:cactus';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cake */
     case Cake = 'withicons-bento:cake';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cake-slice */
+    case CakeSlice = 'withicons-bento:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:calculator */
     case Calculator = 'withicons-bento:calculator';
@@ -535,8 +610,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:calendar-clock */
     case CalendarClock = 'withicons-bento:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:calendar-cog */
+    case CalendarCog = 'withicons-bento:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:calendar-dates */
+    case CalendarDates = 'withicons-bento:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:calendar-days */
     case CalendarDays = 'withicons-bento:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:calendar-fold */
+    case CalendarFold = 'withicons-bento:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:calendar-heart */
     case CalendarHeart = 'withicons-bento:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:camera-off */
     case CameraOff = 'withicons-bento:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:camera-plus */
+    case CameraPlus = 'withicons-bento:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:candy */
     case Candy = 'withicons-bento:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:car-front */
     case CarFront = 'withicons-bento:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:caravan */
+    case Caravan = 'withicons-bento:caravan';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:carrot */
     case Carrot = 'withicons-bento:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cash-register */
     case CashRegister = 'withicons-bento:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cassette-tape */
+    case CassetteTape = 'withicons-bento:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cast */
     case Cast = 'withicons-bento:cast';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:castle */
+    case Castle = 'withicons-bento:castle';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cat */
     case Cat = 'withicons-bento:cat';
@@ -634,6 +730,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-bento:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-bubble */
+    case ChartBubble = 'withicons-bento:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-candlestick */
     case ChartCandlestick = 'withicons-bento:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-gantt */
     case ChartGantt = 'withicons-bento:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-histogram */
+    case ChartHistogram = 'withicons-bento:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-line */
     case ChartLine = 'withicons-bento:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-pie */
     case ChartPie = 'withicons-bento:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-radar */
+    case ChartRadar = 'withicons-bento:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-scatter */
     case ChartScatter = 'withicons-bento:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-spline */
     case ChartSpline = 'withicons-bento:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-treemap */
+    case ChartTreemap = 'withicons-bento:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chart-waterfall */
+    case ChartWaterfall = 'withicons-bento:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:check */
     case Check = 'withicons-bento:check';
@@ -717,6 +828,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chevrons-up-down */
     case ChevronsUpDown = 'withicons-bento:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chili */
+    case Chili = 'withicons-bento:chili';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:chinese-knot */
     case ChineseKnot = 'withicons-bento:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:clock-check */
     case ClockCheck = 'withicons-bento:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:clock-plus */
+    case ClockPlus = 'withicons-bento:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:close */
     case Close = 'withicons-bento:close';
 
@@ -853,8 +970,14 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cloud-lightning */
     case CloudLightning = 'withicons-bento:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cloud-lock */
+    case CloudLock = 'withicons-bento:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cloud-moon */
     case CloudMoon = 'withicons-bento:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-bento:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cloud-off */
     case CloudOff = 'withicons-bento:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:contact */
     case Contact = 'withicons-bento:contact';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:contact-round */
+    case ContactRound = 'withicons-bento:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:contactless */
     case Contactless = 'withicons-bento:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:copy-check */
     case CopyCheck = 'withicons-bento:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:copy-plus */
+    case CopyPlus = 'withicons-bento:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:corner-down-left */
     case CornerDownLeft = 'withicons-bento:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:corner-up-right */
     case CornerUpRight = 'withicons-bento:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cow */
+    case Cow = 'withicons-bento:cow';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:cpu */
     case Cpu = 'withicons-bento:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:crown */
     case Crown = 'withicons-bento:crown';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:crutch */
+    case Crutch = 'withicons-bento:crutch';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:crystal-ball */
     case CrystalBall = 'withicons-bento:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:dollar-sign */
     case DollarSign = 'withicons-bento:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:dolphin */
+    case Dolphin = 'withicons-bento:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:donut */
     case Donut = 'withicons-bento:donut';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:door-closed */
     case DoorClosed = 'withicons-bento:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:door-lock */
+    case DoorLock = 'withicons-bento:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:door-open */
     case DoorOpen = 'withicons-bento:door-open';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:download */
     case Download = 'withicons-bento:download';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:drafting-compass */
+    case DraftingCompass = 'withicons-bento:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:drag-handle */
     case DragHandle = 'withicons-bento:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:droplet */
     case Droplet = 'withicons-bento:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:droplet-off */
+    case DropletOff = 'withicons-bento:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:droplets */
     case Droplets = 'withicons-bento:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:egg */
     case Egg = 'withicons-bento:egg';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:egg-fried */
+    case EggFried = 'withicons-bento:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:elephant */
+    case Elephant = 'withicons-bento:elephant';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:eraser */
     case Eraser = 'withicons-bento:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:fence */
     case Fence = 'withicons-bento:fence';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:ferris-wheel */
+    case FerrisWheel = 'withicons-bento:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file */
     case File = 'withicons-bento:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-audio */
     case FileAudio = 'withicons-bento:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-badge */
+    case FileBadge = 'withicons-bento:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-box */
+    case FileBox = 'withicons-bento:file-box';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-chart */
     case FileChart = 'withicons-bento:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-down */
     case FileDown = 'withicons-bento:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-heart */
+    case FileHeart = 'withicons-bento:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-image */
     case FileImage = 'withicons-bento:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-json */
     case FileJson = 'withicons-bento:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-key */
+    case FileKey = 'withicons-bento:file-key';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-lock */
     case FileLock = 'withicons-bento:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-question */
     case FileQuestion = 'withicons-bento:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-scan */
+    case FileScan = 'withicons-bento:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-search */
     case FileSearch = 'withicons-bento:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-signature */
+    case FileSignature = 'withicons-bento:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-spreadsheet */
     case FileSpreadsheet = 'withicons-bento:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-symlink */
+    case FileSymlink = 'withicons-bento:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-terminal */
+    case FileTerminal = 'withicons-bento:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-text */
     case FileText = 'withicons-bento:file-text';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-up */
     case FileUp = 'withicons-bento:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-user */
+    case FileUser = 'withicons-bento:file-user';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:file-video */
     case FileVideo = 'withicons-bento:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:fingerprint */
     case Fingerprint = 'withicons-bento:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:fire-extinguisher */
+    case FireExtinguisher = 'withicons-bento:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:firecracker */
     case Firecracker = 'withicons-bento:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:fish */
     case Fish = 'withicons-bento:fish';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:fishing-rod */
+    case FishingRod = 'withicons-bento:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:flag */
     case Flag = 'withicons-bento:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:flask-conical */
     case FlaskConical = 'withicons-bento:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:flask-round */
+    case FlaskRound = 'withicons-bento:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:flip-horizontal */
     case FlipHorizontal = 'withicons-bento:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:flower */
     case Flower = 'withicons-bento:flower';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:flower-2 */
+    case Flower_2 = 'withicons-bento:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder */
     case Folder = 'withicons-bento:folder';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-archive */
+    case FolderArchive = 'withicons-bento:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-check */
     case FolderCheck = 'withicons-bento:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-closed */
+    case FolderClosed = 'withicons-bento:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-code */
+    case FolderCode = 'withicons-bento:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-cog */
+    case FolderCog = 'withicons-bento:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-down */
     case FolderDown = 'withicons-bento:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-git */
+    case FolderGit = 'withicons-bento:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-heart */
+    case FolderHeart = 'withicons-bento:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-input */
+    case FolderInput = 'withicons-bento:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-kanban */
+    case FolderKanban = 'withicons-bento:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-key */
+    case FolderKey = 'withicons-bento:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-lock */
     case FolderLock = 'withicons-bento:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-open */
     case FolderOpen = 'withicons-bento:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-output */
+    case FolderOutput = 'withicons-bento:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-pen */
+    case FolderPen = 'withicons-bento:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-plus */
     case FolderPlus = 'withicons-bento:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-search */
     case FolderSearch = 'withicons-bento:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-sync */
+    case FolderSync = 'withicons-bento:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:folder-tree */
     case FolderTree = 'withicons-bento:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:footprints */
     case Footprints = 'withicons-bento:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:forklift */
+    case Forklift = 'withicons-bento:forklift';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:forward */
     case Forward = 'withicons-bento:forward';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:french-fries */
+    case FrenchFries = 'withicons-bento:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:frown */
     case Frown = 'withicons-bento:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:git-branch-plus */
     case GitBranchPlus = 'withicons-bento:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:git-cherry-pick */
+    case GitCherryPick = 'withicons-bento:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:git-commit */
     case GitCommit = 'withicons-bento:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:grid-2x2 */
     case Grid_2x2 = 'withicons-bento:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:grid-3x3 */
+    case Grid_3x3 = 'withicons-bento:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:grip-horizontal */
     case GripHorizontal = 'withicons-bento:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:gulal */
     case Gulal = 'withicons-bento:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:ham */
+    case Ham = 'withicons-bento:ham';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hammer */
     case Hammer = 'withicons-bento:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hand-coins */
     case HandCoins = 'withicons-bento:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hand-grab */
+    case HandGrab = 'withicons-bento:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hand-heart */
     case HandHeart = 'withicons-bento:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hand-helping */
+    case HandHelping = 'withicons-bento:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hand-metal */
+    case HandMetal = 'withicons-bento:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hand-sanitizer */
+    case HandSanitizer = 'withicons-bento:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:handshake */
     case Handshake = 'withicons-bento:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:heading-3 */
     case Heading_3 = 'withicons-bento:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:heading-4 */
+    case Heading_4 = 'withicons-bento:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:headphones */
     case Headphones = 'withicons-bento:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:history */
     case History = 'withicons-bento:history';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hockey */
+    case Hockey = 'withicons-bento:hockey';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:holi-splash */
     case HoliSplash = 'withicons-bento:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hospital */
     case Hospital = 'withicons-bento:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hospital-bed */
+    case HospitalBed = 'withicons-bento:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hot-cocoa */
     case HotCocoa = 'withicons-bento:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hot-dog */
+    case HotDog = 'withicons-bento:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:hotel */
     case Hotel = 'withicons-bento:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:ice-cream */
     case IceCream = 'withicons-bento:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-bento:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:id-card */
     case IdCard = 'withicons-bento:id-card';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:image */
     case Image = 'withicons-bento:image';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:image-down */
+    case ImageDown = 'withicons-bento:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:image-minus */
+    case ImageMinus = 'withicons-bento:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:image-off */
     case ImageOff = 'withicons-bento:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:image-play */
+    case ImagePlay = 'withicons-bento:image-play';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:image-plus */
     case ImagePlus = 'withicons-bento:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:image-sparkles */
     case ImageSparkles = 'withicons-bento:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:image-up */
+    case ImageUp = 'withicons-bento:image-up';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:images */
     case Images = 'withicons-bento:images';
@@ -1537,6 +1822,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:info-circle */
     case InfoCircle = 'withicons-bento:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:iron */
+    case Iron = 'withicons-bento:iron';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:italic */
     case Italic = 'withicons-bento:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:kanban */
     case Kanban = 'withicons-bento:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:kayak */
+    case Kayak = 'withicons-bento:kayak';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:key */
     case Key = 'withicons-bento:key';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:key-round */
     case KeyRound = 'withicons-bento:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:key-square */
+    case KeySquare = 'withicons-bento:key-square';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:keyboard */
     case Keyboard = 'withicons-bento:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:keyboard-off */
+    case KeyboardOff = 'withicons-bento:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:kite */
     case Kite = 'withicons-bento:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:laddoo */
     case Laddoo = 'withicons-bento:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:ladybug */
+    case Ladybug = 'withicons-bento:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:lamp */
     case Lamp = 'withicons-bento:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:lamp-ceiling */
+    case LampCeiling = 'withicons-bento:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:lamp-desk */
     case LampDesk = 'withicons-bento:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:lamp-floor */
+    case LampFloor = 'withicons-bento:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:landmark */
     case Landmark = 'withicons-bento:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:layout-list */
     case LayoutList = 'withicons-bento:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-bento:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:layout-template */
     case LayoutTemplate = 'withicons-bento:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:leaf */
     case Leaf = 'withicons-bento:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:leafy-green */
+    case LeafyGreen = 'withicons-bento:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:library */
     case Library = 'withicons-bento:library';
@@ -1623,6 +1935,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:lightbulb-off */
     case LightbulbOff = 'withicons-bento:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:lighthouse */
+    case Lighthouse = 'withicons-bento:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:link */
     case Link = 'withicons-bento:link';
@@ -1639,6 +1954,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:list-checks */
     case ListChecks = 'withicons-bento:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:list-collapse */
+    case ListCollapse = 'withicons-bento:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:list-filter */
     case ListFilter = 'withicons-bento:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:list-plus */
     case ListPlus = 'withicons-bento:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:list-start */
+    case ListStart = 'withicons-bento:list-start';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:list-todo */
     case ListTodo = 'withicons-bento:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:list-tree */
     case ListTree = 'withicons-bento:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:list-video */
+    case ListVideo = 'withicons-bento:list-video';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:list-x */
     case ListX = 'withicons-bento:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:loader-circle */
     case LoaderCircle = 'withicons-bento:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-bento:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:locate-fixed */
     case LocateFixed = 'withicons-bento:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:lunar-drum */
     case LunarDrum = 'withicons-bento:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:lungs */
+    case Lungs = 'withicons-bento:lungs';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:magnet */
     case Magnet = 'withicons-bento:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:map-pin-check */
     case MapPinCheck = 'withicons-bento:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:map-pin-house */
+    case MapPinHouse = 'withicons-bento:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:map-pin-off */
     case MapPinOff = 'withicons-bento:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:map-pin-plus */
     case MapPinPlus = 'withicons-bento:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:map-pinned */
+    case MapPinned = 'withicons-bento:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:marigold */
     case Marigold = 'withicons-bento:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:megaphone */
     case Megaphone = 'withicons-bento:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:megaphone-off */
+    case MegaphoneOff = 'withicons-bento:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:meh */
     case Meh = 'withicons-bento:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-circle-more */
     case MessageCircleMore = 'withicons-bento:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-circle-off */
+    case MessageCircleOff = 'withicons-bento:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-circle-plus */
     case MessageCirclePlus = 'withicons-bento:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-circle-question */
     case MessageCircleQuestion = 'withicons-bento:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-circle-reply */
+    case MessageCircleReply = 'withicons-bento:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-circle-warning */
+    case MessageCircleWarning = 'withicons-bento:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-circle-x */
+    case MessageCircleX = 'withicons-bento:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-square */
     case MessageSquare = 'withicons-bento:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-square-dot */
     case MessageSquareDot = 'withicons-bento:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-square-heart */
+    case MessageSquareHeart = 'withicons-bento:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-square-more */
+    case MessageSquareMore = 'withicons-bento:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-square-plus */
     case MessageSquarePlus = 'withicons-bento:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-square-quote */
+    case MessageSquareQuote = 'withicons-bento:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:message-square-text */
     case MessageSquareText = 'withicons-bento:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:messages */
     case Messages = 'withicons-bento:messages';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:messages-square */
+    case MessagesSquare = 'withicons-bento:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:mic-2 */
+    case Mic_2 = 'withicons-bento:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:mic-vocal */
     case MicVocal = 'withicons-bento:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:monitor */
     case Monitor = 'withicons-bento:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:monitor-check */
+    case MonitorCheck = 'withicons-bento:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:monitor-off */
     case MonitorOff = 'withicons-bento:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:monitor-play */
+    case MonitorPlay = 'withicons-bento:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:monitor-smartphone */
     case MonitorSmartphone = 'withicons-bento:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:monitor-speaker */
+    case MonitorSpeaker = 'withicons-bento:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:moon */
     case Moon = 'withicons-bento:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:move */
     case Move = 'withicons-bento:move';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:move-diagonal */
+    case MoveDiagonal = 'withicons-bento:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:mushroom */
     case Mushroom = 'withicons-bento:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:music-note */
     case MusicNote = 'withicons-bento:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:music-off */
+    case MusicOff = 'withicons-bento:music-off';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:navigation */
     case Navigation = 'withicons-bento:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:octagon-x */
     case OctagonX = 'withicons-bento:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:octopus */
+    case Octopus = 'withicons-bento:octopus';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:oven */
     case Oven = 'withicons-bento:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:package-plus */
     case PackagePlus = 'withicons-bento:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:package-search */
+    case PackageSearch = 'withicons-bento:package-search';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:package-x */
     case PackageX = 'withicons-bento:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:panel-bottom */
     case PanelBottom = 'withicons-bento:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:panel-left */
+    case PanelLeft = 'withicons-bento:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:panel-left-close */
     case PanelLeftClose = 'withicons-bento:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:paw-print */
     case PawPrint = 'withicons-bento:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:peach */
+    case Peach = 'withicons-bento:peach';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:peacock-feather */
     case PeacockFeather = 'withicons-bento:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:pear */
+    case Pear = 'withicons-bento:pear';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:pen-line */
     case PenLine = 'withicons-bento:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:pencil */
     case Pencil = 'withicons-bento:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:pencil-off */
+    case PencilOff = 'withicons-bento:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:pencil-ruler */
     case PencilRuler = 'withicons-bento:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:percent */
     case Percent = 'withicons-bento:percent';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:person-cycling */
+    case PersonCycling = 'withicons-bento:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:person-dancing */
+    case PersonDancing = 'withicons-bento:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:person-running */
     case PersonRunning = 'withicons-bento:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:person-swimming */
     case PersonSwimming = 'withicons-bento:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:person-walking */
+    case PersonWalking = 'withicons-bento:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:phone */
     case Phone = 'withicons-bento:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:phone-outgoing */
     case PhoneOutgoing = 'withicons-bento:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:phone-plus */
+    case PhonePlus = 'withicons-bento:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:piano */
     case Piano = 'withicons-bento:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:pin-off */
     case PinOff = 'withicons-bento:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:pinata */
+    case Pinata = 'withicons-bento:pinata';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:pipette */
     case Pipette = 'withicons-bento:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:plum-blossom */
     case PlumBlossom = 'withicons-bento:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:plumbob */
+    case Plumbob = 'withicons-bento:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:plus */
     case Plus = 'withicons-bento:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:popcorn */
     case Popcorn = 'withicons-bento:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:postcard */
+    case Postcard = 'withicons-bento:postcard';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:potted-plant */
     case PottedPlant = 'withicons-bento:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:presentation */
     case Presentation = 'withicons-bento:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:pretzel */
+    case Pretzel = 'withicons-bento:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:printer */
     case Printer = 'withicons-bento:printer';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:printer-check */
+    case PrinterCheck = 'withicons-bento:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:projector */
     case Projector = 'withicons-bento:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:rangoli-pattern */
     case RangoliPattern = 'withicons-bento:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:rat */
+    case Rat = 'withicons-bento:rat';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:receipt */
     case Receipt = 'withicons-bento:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:redo */
     case Redo = 'withicons-bento:redo';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:redo-2 */
+    case Redo_2 = 'withicons-bento:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:refresh */
     case Refresh = 'withicons-bento:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:rocket */
     case Rocket = 'withicons-bento:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:roller-coaster */
+    case RollerCoaster = 'withicons-bento:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:rolling-pin */
     case RollingPin = 'withicons-bento:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:rose-bouquet */
     case RoseBouquet = 'withicons-bento:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:rotate-3d */
+    case Rotate_3d = 'withicons-bento:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:rotate-ccw */
     case RotateCcw = 'withicons-bento:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:rss */
     case Rss = 'withicons-bento:rss';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:rugby */
+    case Rugby = 'withicons-bento:rugby';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:ruler */
     case Ruler = 'withicons-bento:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:scan-face */
     case ScanFace = 'withicons-bento:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:scan-line */
+    case ScanLine = 'withicons-bento:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:scan-qr-code */
+    case ScanQrCode = 'withicons-bento:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:scan-search */
     case ScanSearch = 'withicons-bento:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:screen-share */
     case ScreenShare = 'withicons-bento:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:screen-share-off */
+    case ScreenShareOff = 'withicons-bento:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:screwdriver */
     case Screwdriver = 'withicons-bento:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:send-horizontal */
     case SendHorizontal = 'withicons-bento:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:send-to-back */
+    case SendToBack = 'withicons-bento:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:server */
     case Server = 'withicons-bento:server';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:server-cog */
     case ServerCog = 'withicons-bento:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:server-crash */
+    case ServerCrash = 'withicons-bento:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:server-off */
     case ServerOff = 'withicons-bento:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shield-alert */
     case ShieldAlert = 'withicons-bento:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shield-ban */
+    case ShieldBan = 'withicons-bento:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shield-check */
     case ShieldCheck = 'withicons-bento:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-bento:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shield-half */
     case ShieldHalf = 'withicons-bento:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shirt */
     case Shirt = 'withicons-bento:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shoe */
+    case Shoe = 'withicons-bento:shoe';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shopping-bag */
     case ShoppingBag = 'withicons-bento:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-bento:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shopping-cart-x */
+    case ShoppingCartX = 'withicons-bento:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shovel */
     case Shovel = 'withicons-bento:shovel';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shower-head */
     case ShowerHead = 'withicons-bento:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shrimp */
+    case Shrimp = 'withicons-bento:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:shuffle */
     case Shuffle = 'withicons-bento:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:signal */
     case Signal = 'withicons-bento:signal';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:signal-high */
+    case SignalHigh = 'withicons-bento:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:signal-zero */
+    case SignalZero = 'withicons-bento:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:signature */
     case Signature = 'withicons-bento:signature';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:signpost */
     case Signpost = 'withicons-bento:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:sim-card */
+    case SimCard = 'withicons-bento:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:siren */
     case Siren = 'withicons-bento:siren';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:skateboard */
+    case Skateboard = 'withicons-bento:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:skip-back */
     case SkipBack = 'withicons-bento:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:sliders */
     case Sliders = 'withicons-bento:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-bento:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:smartphone */
     case Smartphone = 'withicons-bento:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:smartphone-charging */
     case SmartphoneCharging = 'withicons-bento:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:smartphone-lock */
+    case SmartphoneLock = 'withicons-bento:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:smartphone-message */
     case SmartphoneMessage = 'withicons-bento:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:smile-plus */
     case SmilePlus = 'withicons-bento:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:snail */
+    case Snail = 'withicons-bento:snail';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:snake */
+    case Snake = 'withicons-bento:snake';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:snow-globe */
     case SnowGlobe = 'withicons-bento:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:snowboard */
+    case Snowboard = 'withicons-bento:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:snowflake */
     case Snowflake = 'withicons-bento:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:split */
     case Split = 'withicons-bento:split';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:spray-can */
+    case SprayCan = 'withicons-bento:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:sprout */
     case Sprout = 'withicons-bento:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:square-minus */
     case SquareMinus = 'withicons-bento:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:square-play */
+    case SquarePlay = 'withicons-bento:square-play';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:square-plus */
     case SquarePlus = 'withicons-bento:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-bento:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:square-terminal */
     case SquareTerminal = 'withicons-bento:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:square-x */
     case SquareX = 'withicons-bento:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:squirrel */
+    case Squirrel = 'withicons-bento:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:stamp */
     case Stamp = 'withicons-bento:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:sun-moon */
     case SunMoon = 'withicons-bento:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:sun-snow */
+    case SunSnow = 'withicons-bento:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:sunrise */
     case Sunrise = 'withicons-bento:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:superscript */
     case Superscript = 'withicons-bento:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:surfboard */
+    case Surfboard = 'withicons-bento:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:surprised */
     case Surprised = 'withicons-bento:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:tablet */
     case Tablet = 'withicons-bento:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:tablet-smartphone */
+    case TabletSmartphone = 'withicons-bento:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:taco */
+    case Taco = 'withicons-bento:taco';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:tag */
     case Tag = 'withicons-bento:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:text-cursor-input */
     case TextCursorInput = 'withicons-bento:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:text-quote */
+    case TextQuote = 'withicons-bento:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:text-search */
     case TextSearch = 'withicons-bento:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:ticket */
     case Ticket = 'withicons-bento:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:ticket-check */
+    case TicketCheck = 'withicons-bento:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:ticket-percent */
     case TicketPercent = 'withicons-bento:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:tickets-plane */
+    case TicketsPlane = 'withicons-bento:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:timer */
     case Timer = 'withicons-bento:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:timer-reset */
     case TimerReset = 'withicons-bento:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:toaster */
+    case Toaster = 'withicons-bento:toaster';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:toggle */
     case Toggle = 'withicons-bento:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:toggle-right */
+    case ToggleRight = 'withicons-bento:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:toilet */
     case Toilet = 'withicons-bento:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:tornado */
     case Tornado = 'withicons-bento:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:tractor */
+    case Tractor = 'withicons-bento:tractor';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:traffic-cone */
     case TrafficCone = 'withicons-bento:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:train */
     case Train = 'withicons-bento:train';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:tram-front */
+    case TramFront = 'withicons-bento:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:trash */
     case Trash = 'withicons-bento:trash';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:trash-2 */
     case Trash_2 = 'withicons-bento:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:trash-x */
+    case TrashX = 'withicons-bento:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:tree-deciduous */
     case TreeDeciduous = 'withicons-bento:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:trending-up */
     case TrendingUp = 'withicons-bento:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:trending-up-down */
+    case TrendingUpDown = 'withicons-bento:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:triangle */
     case Triangle = 'withicons-bento:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:truck */
     case Truck = 'withicons-bento:truck';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:trumpet */
+    case Trumpet = 'withicons-bento:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:turtle */
     case Turtle = 'withicons-bento:turtle';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:tv */
     case Tv = 'withicons-bento:tv';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:tv-minimal */
+    case TvMinimal = 'withicons-bento:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:type */
     case Type = 'withicons-bento:type';
@@ -2800,11 +3355,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:umbrella */
     case Umbrella = 'withicons-bento:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:umbrella-off */
+    case UmbrellaOff = 'withicons-bento:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:underline */
     case Underline = 'withicons-bento:underline';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:undo */
     case Undo = 'withicons-bento:undo';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:undo-2 */
+    case Undo_2 = 'withicons-bento:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:ungroup */
     case Ungroup = 'withicons-bento:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:user-heart */
     case UserHeart = 'withicons-bento:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:user-key */
+    case UserKey = 'withicons-bento:user-key';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:user-lock */
     case UserLock = 'withicons-bento:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:user-round */
     case UserRound = 'withicons-bento:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:user-round-check */
+    case UserRoundCheck = 'withicons-bento:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:user-round-plus */
+    case UserRoundPlus = 'withicons-bento:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:user-search */
     case UserSearch = 'withicons-bento:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:users-round */
     case UsersRound = 'withicons-bento:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:users-x */
+    case UsersX = 'withicons-bento:users-x';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:utensils */
     case Utensils = 'withicons-bento:utensils';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:utensils-crossed */
     case UtensilsCrossed = 'withicons-bento:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:vacuum */
+    case Vacuum = 'withicons-bento:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:variable */
     case Variable = 'withicons-bento:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:video-plus */
     case VideoPlus = 'withicons-bento:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:violin */
+    case Violin = 'withicons-bento:violin';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:virus */
     case Virus = 'withicons-bento:virus';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:voicemail */
     case Voicemail = 'withicons-bento:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:volcano */
+    case Volcano = 'withicons-bento:volcano';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:volleyball */
     case Volleyball = 'withicons-bento:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:vr-headset */
     case VrHeadset = 'withicons-bento:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:walkie-talkie */
+    case WalkieTalkie = 'withicons-bento:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:wallet */
     case Wallet = 'withicons-bento:wallet';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:wallet-cards */
     case WalletCards = 'withicons-bento:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:wallet-minimal */
+    case WalletMinimal = 'withicons-bento:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:wand */
     case Wand = 'withicons-bento:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:water-balloon */
     case WaterBalloon = 'withicons-bento:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:watermelon */
+    case Watermelon = 'withicons-bento:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:waves */
     case Waves = 'withicons-bento:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsBento: string
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:weight */
     case Weight = 'withicons-bento:weight';
 
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:whale */
+    case Whale = 'withicons-bento:whale';
+
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:wheat */
     case Wheat = 'withicons-bento:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:whistle */
+    case Whistle = 'withicons-bento:whistle';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:wifi */
     case Wifi = 'withicons-bento:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsBento: string
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:workflow */
     case Workflow = 'withicons-bento:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:worm */
+    case Worm = 'withicons-bento:worm';
 
     /** @see https://icones.js.org/collection/withicons-bento?icon=withicons-bento:worried */
     case Worried = 'withicons-bento:worried';
